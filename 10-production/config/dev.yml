@@ -1,0 +1,7 @@
+# Dev environment config (target: dev)
+catalog: learning_dev
+schema: default
+landing_path: /Volumes/learning_dev/default/landing
+checkpoint_base: /Volumes/learning_dev/default/checkpoints
+schedule_cron: "0 0 6 * * ?"
+timezone: Australia/Melbourne

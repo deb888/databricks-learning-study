@@ -1,0 +1,7 @@
+# Prod environment config (target: prod)
+catalog: learning_prod
+schema: default
+landing_path: /Volumes/learning_prod/default/landing
+checkpoint_base: /Volumes/learning_prod/default/checkpoints
+schedule_cron: "0 0 6 * * ?"
+timezone: Australia/Melbourne

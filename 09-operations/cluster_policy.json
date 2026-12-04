@@ -1,0 +1,1 @@
+{"custom_tags":{"ResourceClass":"SingleNode"},"data_security_mode":{"defaultValue":"SINGLE_USER","type":"fixed"},"num_workers":{"defaultValue":0,"type":"fixed"},"runtime_engine":{"defaultValue":"STANDARD","type":"fixed"},"spark_version":{"defaultValue":"15.4.x-scala2.12","type":"fixed"}}

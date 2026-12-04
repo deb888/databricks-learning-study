@@ -1,0 +1,11 @@
+order_id,customer_id,product_id,quantity,unit_price,order_date,status
+O1001,C001,P101,2,49.99,2026-11-01,completed
+O1002,C002,P102,1,129.00,2026-11-02,completed
+O1003,C001,P103,3,19.99,2026-11-03,refunded
+O1004,C003,P101,1,49.99,2026-11-04,completed
+O1005,C004,P104,5,9.99,2026-11-05,completed
+O1006,C002,P103,2,19.99,2026-11-06,cancelled
+O1007,C005,P102,1,129.00,2026-11-07,completed
+O1008,C003,P104,4,9.99,2026-11-08,completed
+O1009,C001,P102,1,129.00,2026-11-09,completed
+O1010,C006,P101,2,49.99,2026-11-10,completed
