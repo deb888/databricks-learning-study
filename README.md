@@ -14,6 +14,9 @@ production setup (Asset Bundle + CI/CD + tests).
   so you can follow along without running it.
 - To run locally: Python 3.10+ for the unit tests only (`pip install pytest pyyaml`).
   PySpark itself is **not** needed locally; it runs on the Databricks cluster.
+- Hosting on AWS? See [docs/aws-hosting.md](docs/aws-hosting.md) — what the
+  control plane / data plane split means, step-by-step workspace setup,
+  networking, serverless vs classic clusters, cost and security.
 
 ## How to use it
 
